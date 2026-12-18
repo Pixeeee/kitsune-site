@@ -1,0 +1,5 @@
+Kitsune Sans prototype v0.1
+
+Original font source supplied by the project owner on 1 December 2026 as Kitsune_Font_Source.zip. The owner expressly requested building and applying this family to Kitsune. The source describes its outlines as original and reads no third-party font files. Six static weights, limited Latin coverage; no separate Display, italic or variable family is included.
+
+Compiled from the unchanged supplied source, with a documented clipping-metric correction that preserves all TTF/CFF glyph outlines and nominal typographic metrics. See PROVENANCE.json, Metric-Adjustment.json and the unchanged source archive. Build-only FontTools/Shapely/Brotli/NumPy are not runtime font dependencies. This notice records supplied provenance and does not invent an upstream open-source license.

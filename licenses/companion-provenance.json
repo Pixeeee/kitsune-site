@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "mossbit.png",
+      "source": "companion-lab/assets/mochi-thumb.png",
+      "sha256": "8d05a8402adb699fa3c276ae5a1402d5ee5d9fde36c4e9564bbe57c47d357b2b",
+      "use": "Unchanged static thumbnail, original generated companion artwork",
+      "generation": {
+        "id": "mochi",
+        "name": "Mossbit",
+        "description": "Leaf-crowned creature",
+        "subject": "MOSSBIT: a tiny original pear-shaped moss-green woodland creature, a pale mint face inset inside a dark acorn-like cap, three oversized unequal leaves forming a sideways crown, two stubby root feet, small mitten arms, a short curled vine tail, warm honey eyes. Jade and mint with walnut accents, friendly proud expression. Unusual leaf-crown silhouette; no flower on back, no ordinary cat or dog.",
+        "generatedFile": "exec-6970be41-67da-4758-80b1-14437ebad568.png",
+        "prompt": "Use case: stylized-concept. Asset type: production PNG sprite-animation atlas for a small desktop companion.\nCreate an ORIGINAL collectible fantasy creature in the charming, instantly recognizable 2D monster-catching RPG pixel-art vocabulary, with its own unique design, not a depiction of any existing Pok\u00e9mon. Crisp chunky black pixel outlines, intentional clusters of square pixels, 3-tone shading, simple readable face and expressive tiny limbs. This is a replacement character design, not a recolor of a cat or dog.\nOUTPUT: exactly 8 columns and 8 rows, a uniform 64-frame atlas on a genuinely transparent background, square image. No text, labels, grids, panels, ground, glow, drop shadow, checkerboard or background color. Every frame is centered in its equal-sized cell, fully inside it with generous transparent padding, same locked scale, camera, colors and identity. Favor actual pose and facial changes over translating an identical image.\nROW 1 idle: 8 sequential frames gentle breathe, blink, tail or appendage movement, returns seamlessly.\nROW 2 hover: 8 sequential frames curious head tilt and perk-up, looping smoothly.\nROW 3 touch/click: 8 sequential frames happy squash, smile, delighted little pose, settle.\nROW 4 drag: 8 frames picked-up hanging pose, feet tucked or dangling, appendages sway, a coherent loop.\nROW 5 release: 8 frames landing squash, small rebound, settling to idle.\nROW 6 focus: 8 quiet attentive frames, slow blink, small movement.\nROW 7 reminder: 8 frames perk up, raise one hand or fin, wave, settle.\nROW 8 sleep: 8 frames restful closed eyes and slow breathing, remains asleep throughout the row.\nKeep this one creature identical across all 64 frames, no accessories appearing or disappearing. Flat pixel art, no 3D rendering, no painterly texture or antialiased softness.\n\nCHARACTER DESIGN: MOSSBIT: a tiny original pear-shaped moss-green woodland creature, a pale mint face inset inside a dark acorn-like cap, three oversized unequal leaves forming a sideways crown, two stubby root feet, small mitten arms, a short curled vine tail, warm honey eyes. Jade and mint with walnut accents, friendly proud expression. Unusual leaf-crown silhouette; no flower on back, no ordinary cat or dog."
+      }
+    },
+    {
+      "file": "orbit.png",
+      "source": "companion-lab/assets/cocoa-thumb.png",
+      "sha256": "d5b19aa512f15bff894e6748676786584755b7dca61839ec122ee494817f1116",
+      "use": "Unchanged static thumbnail, original generated companion artwork",
+      "generation": {
+        "id": "cocoa",
+        "name": "Orbit",
+        "description": "Moon-wing creature",
+        "subject": "ORBIT: a tiny original violet night-moth fantasy creature. Compact plump lavender body with a cream crescent on chest, two asymmetric rounded diamond-shaped deep-plum wings decorated with small pale yellow star spots, two short silver antennae each tipped with a little round pearl, tiny feet, large curious dark eyes. The lower wings are small and upper wings broad. Plum, lavender and pale yellow. A clear moth-like collectible creature silhouette, never an ordinary dog or cat.",
+        "generatedFile": "exec-3cde6318-48a1-4f60-a08d-3d5211c066b5.png",
+        "prompt": "Use case: stylized-concept. Asset type: production PNG sprite-animation atlas for a small desktop companion.\nCreate an ORIGINAL collectible fantasy creature in the charming, instantly recognizable 2D monster-catching RPG pixel-art vocabulary, with its own unique design, not a depiction of any existing Pok\u00e9mon. Crisp chunky black pixel outlines, intentional clusters of square pixels, 3-tone shading, simple readable face and expressive tiny limbs. This is a replacement character design, not a recolor of a cat or dog.\nOUTPUT: exactly 8 columns and 8 rows, a uniform 64-frame atlas on a genuinely transparent background, square image. No text, labels, grids, panels, ground, glow, drop shadow, checkerboard or background color. Every frame is centered in its equal-sized cell, fully inside it with generous transparent padding, same locked scale, camera, colors and identity. Favor actual pose and facial changes over translating an identical image.\nROW 1 idle: 8 sequential frames gentle breathe, blink, tail or appendage movement, returns seamlessly.\nROW 2 hover: 8 sequential frames curious head tilt and perk-up, looping smoothly.\nROW 3 touch/click: 8 sequential frames happy squash, smile, delighted little pose, settle.\nROW 4 drag: 8 frames picked-up hanging pose, feet tucked or dangling, appendages sway, a coherent loop.\nROW 5 release: 8 frames landing squash, small rebound, settling to idle.\nROW 6 focus: 8 quiet attentive frames, slow blink, small movement.\nROW 7 reminder: 8 frames perk up, raise one hand or fin, wave, settle.\nROW 8 sleep: 8 frames restful closed eyes and slow breathing, remains asleep throughout the row.\nKeep this one creature identical across all 64 frames, no accessories appearing or disappearing. Flat pixel art, no 3D rendering, no painterly texture or antialiased softness.\n\nCHARACTER DESIGN: ORBIT: a tiny original violet night-moth fantasy creature. Compact plump lavender body with a cream crescent on chest, two asymmetric rounded diamond-shaped deep-plum wings decorated with small pale yellow star spots, two short silver antennae each tipped with a little round pearl, tiny feet, large curious dark eyes. The lower wings are small and upper wings broad. Plum, lavender and pale yellow. A clear moth-like collectible creature silhouette, never an ordinary dog or cat."
+      }
+    }
+  ]
+}
